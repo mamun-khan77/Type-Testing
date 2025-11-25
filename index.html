@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing Speed Test</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Sticky Stats Section -->
+    <div class="stats-bar">
+        <div class="container d-flex justify-content-around py-2">
+            <div><strong>Time:</strong> <span id="timer">60</span>s</div>
+            <div><strong>WPM:</strong> <span id="wpm">0</span></div>
+            <div><strong>Mistakes:</strong> <span id="mistakes">0</span></div>
+        </div>
+    </div>
+
+    <div class="container py-5">
+        <h1 class="text-center mb-4">Typing Speed Test</h1>
+
+        <div class="card p-4 shadow-lg">
+            <p id="text-to-type" class="lead text-wrap"></p>
+            <textarea id="input-text" class="form-control mt-3" rows="3" placeholder="Start typing here..." disabled></textarea>
+            <div class="d-flex justify-content-center mt-3">
+                <button id="start-btn" class="btn">Start Test</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

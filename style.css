@@ -1,0 +1,107 @@
+/* Sticky stats bar */
+.stats-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: #111111;
+    color: #FFD700;
+    font-weight: bold;
+    border-bottom: 2px solid #FFD700;
+    z-index: 999;
+}
+
+/* Container padding to avoid overlap */
+body {
+    padding-top: 60px; /* height of stats bar + spacing */
+    background: #000000;
+    color: #FFD700;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Card styling */
+.card {
+    background: #111111;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 8px 20px rgba(255, 215, 0, 0.3);
+}
+
+/* Heading */
+h1 {
+    color: #FFD700;
+    text-shadow: 1px 1px 5px rgba(255, 215, 0, 0.5);
+}
+
+/* Text to type box */
+#text-to-type {
+    padding: 15px;
+    font-size: 1.2rem;
+    background: #000000;
+    border: 2px solid #FFD700;
+    border-radius: 10px;
+    color: #FFD700;
+    min-height: 80px;
+}
+
+/* Input area */
+#input-text {
+    font-size: 1.1rem;
+    margin-top: 15px;
+    background: #000000;
+    color: #FFD700;
+    border: 2px solid #FFD700;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+/* Buttons */
+.btn {
+    font-weight: bold;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    border: 2px solid #FFD700;
+    background: #000000;
+    color: #FFD700;
+}
+
+.btn:hover {
+    background: #FFD700;
+    color: #000000;
+}
+
+/* Correct/Wrong letters */
+.correct {
+    background-color: #1d1903;
+    color: #000000;
+    padding: 0 3px;
+    border-radius: 3px;
+    font-weight: bold;
+}
+
+.wrong {
+    background-color: #FF4C4C;
+    color: #ffffff;
+    padding: 0 3px;
+    border-radius: 3px;
+    font-weight: bold;
+}
+
+
+/* Labels inside card remain white */
+.card p strong {
+    color: #ffffff;
+}
+.card p span {
+    color: #FFD700;
+}
+
+/* Results typed text */
+#typed-text {
+    background: #000000;
+    color: #FFD700;
+    padding: 15px;
+    border-radius: 10px;
+    min-height: 100px;
+    overflow-wrap: break-word;
+}
